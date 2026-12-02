@@ -1,0 +1,59 @@
+{
+  "name": "meltdots-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency fuse bead (Perler, Hama, Artkal, MARD) pegboard size calculator and cross stitch Aida/Evenweave fabric calculator — JS library & stdio MCP server by MeltDots.",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "meltdots",
+    "fuse-beads",
+    "perler-beads",
+    "hama-beads",
+    "artkal",
+    "mard",
+    "pegboard",
+    "cross-stitch",
+    "aida",
+    "fabric-calculator",
+    "pixel-art"
+  ],
+  "homepage": "https://meltdots.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/boh5/meltdots-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/boh5/meltdots-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "MeltDots (https://meltdots.com/)",
+  "mcpName": "io.github.boh5/meltdots-mcp",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "meltdots-mcp": "bin/meltdots-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "i18n",
+    "LICENSE",
+    "README.md",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
